@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Cliente Fácil</title>
+
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+
+
+<body>
+
+
+<!-- CADASTRO DE EMPRESA -->
+
+<div id="cadastroConta">
+
+
+<h1>Criar conta</h1>
+
+
+<p>Cadastre sua empresa</p>
+
+
+
+<input
+
+type="text"
+
+id="empresa"
+
+placeholder="Nome da empresa">
+
+
+
+<input
+
+type="text"
+
+id="novoUsuario"
+
+placeholder="Criar usuário">
+
+
+
+<input
+
+type="password"
+
+id="novaSenha"
+
+placeholder="Criar senha">
+
+
+
+<button onclick="criarConta()">
+
+Cadastrar
+
+</button>
+
+
+<button onclick="voltarLogin()">
+
+Voltar para login
+
+</button>
+
+
+</div><!-- LOGIN -->
+
+<div id="login">
+
+
+<h1>Cliente Fácil</h1>
+
+
+<p>Faça login para continuar</p>
+
+
+
+<input
+
+type="text"
+
+id="usuario"
+
+placeholder="Usuário">
+
+
+
+<input
+
+type="password"
+
+id="senha"
+
+placeholder="Senha">
+
+
+
+<button onclick="fazerLogin()">
+
+Entrar
+
+</button>
+
+
+
+<button onclick="mostrarCadastroConta()">
+
+Criar nova conta
+
+</button>
+
+
+</div><!-- SISTEMA PRINCIPAL -->
+
+<main id="sistema" style="display:none;">
+
+
+
+<header>
+
+
+<h1>Cliente Fácil</h1>
+
+
+<p id="nomeEmpresa">
+
+Sistema de clientes
+
+</p>
+
+
+</header>
+
+
+
+
+<section class="painel">
+
+
+<h2>Painel Administrativo</h2>
+
+
+
+<div class="cards">
+
+
+
+<div class="card">
+
+<h3>Total de clientes</h3>
+
+<p id="contador">
+
+0
+
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Cadastrados hoje</h3>
+
+<p id="hoje">
+
+0
+
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Último cliente</h3>
+
+<p id="ultimo">
+
+Nenhum
+
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section><section class="cadastro">
+
+
+<h2>Cadastrar Cliente</h2>
+
+
+
+<input
+
+type="text"
+
+id="nome"
+
+placeholder="Nome do cliente">
+
+
+
+<input
+
+type="tel"
+
+id="telefone"
+
+placeholder="Telefone">
+
+
+
+<input
+
+type="email"
+
+id="email"
+
+placeholder="E-mail">
+
+
+
+<button onclick="cadastrarCliente()">
+
+Cadastrar
+
+</button>
+
+
+</section>
+
+
+
+
+
+<section class="lista">
+
+
+<h2>Clientes cadastrados</h2>
+
+
+
+<input
+
+type="text"
+
+id="pesquisa"
+
+placeholder="🔎 Pesquisar cliente"
+
+onkeyup="pesquisarCliente()">
+
+
+
+<ul id="listaClientes">
+
+
+</ul>
+
+
+</section><button onclick="sair()">
+
+Sair
+
+</button>
+
+
+
+</main>
+
+
+
+<script src="script.js"></script>
+
+
+
+</body>
+
+
+</html>

@@ -1,0 +1,361 @@
+/* =================================
+   CLIENTE FÁCIL v4.0
+   STYLE.CSS
+================================= */
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+
+
+body{
+
+    background:#f1f5f9;
+    color:#333;
+
+}
+
+
+
+/* =================================
+   LOGIN E CADASTRO DE CONTA
+================================= */
+
+
+#login,
+#cadastroConta{
+
+    width:90%;
+    max-width:400px;
+
+    margin:80px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+
+}
+
+
+
+#login h1,
+#cadastroConta h1{
+
+    text-align:center;
+
+    color:#2563eb;
+
+    margin-bottom:10px;
+
+}
+
+
+
+#login p,
+#cadastroConta p{
+
+    text-align:center;
+
+    color:#666;
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* Campos */
+
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+}
+
+
+
+/* Botões */
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:8px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+
+/* =================================
+   SISTEMA PRINCIPAL
+================================= */
+
+
+header{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:25px;
+
+    text-align:center;
+
+}
+
+
+
+header h1{
+
+    font-size:35px;
+
+}
+
+
+
+main{
+
+    width:95%;
+
+    max-width:1100px;
+
+    margin:30px auto;
+
+}
+
+
+
+section{
+
+    background:white;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.1);
+
+}
+
+
+
+
+/* =================================
+   DASHBOARD
+================================= */
+
+
+.cards{
+
+    display:flex;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.card{
+
+    flex:1;
+
+    min-width:200px;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    text-align:center;
+
+}
+
+
+
+.card h3{
+
+    font-size:16px;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.card p{
+
+    font-size:32px;
+
+    font-weight:bold;
+
+}
+
+
+
+/* =================================
+   CLIENTES
+================================= */
+
+
+.lista ul{
+
+    padding:0;
+
+}
+
+
+
+.lista li{
+
+    list-style:none;
+
+    background:#f8fafc;
+
+    padding:15px;
+
+    margin-bottom:12px;
+
+    border-radius:10px;
+
+    border-left:5px solid #2563eb;
+
+}
+
+
+
+.data{
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+
+
+/* Botão editar */
+
+.editar{
+
+    background:#16a34a;
+
+}
+
+
+
+.editar:hover{
+
+    background:#15803d;
+
+}
+
+
+
+/* Botão excluir */
+
+.excluir{
+
+    background:#dc2626;
+
+}
+
+
+
+.excluir:hover{
+
+    background:#b91c1c;
+
+}
+
+
+
+/* Pesquisa */
+
+#pesquisa{
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* =================================
+   RESPONSIVO CELULAR
+================================= */
+
+
+@media(max-width:768px){
+
+
+    .cards{
+
+        flex-direction:column;
+
+    }
+
+
+    .card{
+
+        width:100%;
+
+    }
+
+
+    main{
+
+        width:95%;
+
+    }
+
+
+}
